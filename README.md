@@ -64,6 +64,18 @@ I'm a second-year Software Engineering student who loves building things that ar
 <tr>
 <td width="50%" valign="top">
 
+### 🚀 [VitalisX](https://github.com/Azharelly/VitalisX)
+> *TypeScript · React · Vite · Dexie/IndexedDB · NASA DONKI*
+
+[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge)](https://vitalisx.vercel.app)
+[![Global Nominee 2026](https://img.shields.io/badge/NASA%20Space%20Apps%202026-Global%20Nominee-gold?style=for-the-badge&logo=nasa&logoColor=black)](https://www.spaceappschallenge.org/2026/awards/global-nominees/)<br>
+A **crew health-monitoring** prototype for long space missions, built at the **NASA Space Apps Challenge 2026**, the world's largest annual hackathon. The team is one of **2,128 Global Nominees** out of 22,000+ teams (under 10%). Each astronaut's readings are compared to **their own baseline** rather than Earth averages, and every alert **explains** the rule that triggered it. Works **offline** (**PWA**), integrates **NASA DONKI** space-weather data, and handles a **12-minute communication delay** with Earth.<br>
+**My role:** rules engine (**Watch/Alert** detection, **radiation** dose calculation), **PWA offline mode** and deployment, plus several screens (radiation, "Why am I seeing this?", report, daily check-in).<br>
+*Built with [Azharelly](https://github.com/Azharelly), [OmarG0007](https://github.com/OmarG0007), [elkhattabimeryem8-blip](https://github.com/elkhattabimeryem8-blip) and [sofiamoita2008-hub](https://github.com/sofiamoita2008-hub).*
+
+</td>
+<td width="50%" valign="top">
+
 ### 🤖 [AI-Language-Learning](https://github.com/DerYokoya/AI-Language-Learning)
 > *JavaScript · REST API · Node.js · Express.js · PostgreSQL · OpenRouter*
 
@@ -71,6 +83,8 @@ I'm a second-year Software Engineering student who loves building things that ar
 A **full-stack** AI language-learning platform with conversational practice, AI-generated flashcards, authentication, and **persistent** progress tracking. Designed **REST APIs** with **Express.js** and **PostgreSQL** while handling AI response structuring, **state management**, and **responsive UI** across devices.
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 📝 [NoteApp](https://github.com/DerYokoya/NoteApp)
@@ -80,8 +94,6 @@ A **full-stack** AI language-learning platform with conversational practice, AI-
 A lightweight desktop note-taking application built with **PyQt6**, featuring an intuitive **GUI**, **persistent** document management, and compatibility with TXT and HTML files. Implemented **PDF export** functionality, a tab-based **document object model** where each file manages its own state, synchronized **state handling**, and **unit-tested** components to ensure reliability across sessions.
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🛠️ [devops-toolkit](https://github.com/DerYokoya/devops-toolkit)
@@ -90,14 +102,6 @@ A lightweight desktop note-taking application built with **PyQt6**, featuring an
 [![ShellCheck](https://github.com/DerYokoya/devops-toolkit/actions/workflows/shellcheck.yml/badge.svg?branch=main)](https://github.com/DerYokoya/devops-toolkit/actions/workflows/shellcheck.yml)
 [![Python Check](https://github.com/DerYokoya/devops-toolkit/actions/workflows/python.yml/badge.svg?branch=main)](https://github.com/DerYokoya/devops-toolkit/actions/workflows/python.yml)<br>
 A collection of **20 Bash and Python automation scripts** for **backups**, **system monitoring**, **deployment**, and **reporting**, built to run safely on a schedule with **cron**. Includes a terminal UI launcher, **dry-run-first** safety checks for destructive actions, and **CI** on every push (**ShellCheck**, **Ruff**, **pytest**). Developed and tested on **Linux (WSL 2)**.
-
-</td>
-<td width="50%" valign="top">
-
-### 🎮 [Telegram-Trivia-Bot](https://github.com/DerYokoya/Telegram-Trivia-Bot)
-> *TypeScript · Node.js · Groq*
-
-A Telegram bot that runs multiplayer trivia quizzes in group chats. Built with **TypeScript** to ensure **type safety** and improve **maintainability**, with **PostgreSQL** used for **persistent data storage**. Integrated **Groq APIs** for dynamic question generation and implemented **in-memory caching** to reduce repeated API requests and **improve response performance** for recurring categories. Feature-complete and archived as a finished project.
 
 </td>
 </tr>
