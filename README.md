@@ -71,7 +71,7 @@ I'm a second-year Software Engineering student who loves building things that ar
 [![Global Nominee 2026](https://img.shields.io/badge/NASA%20Space%20Apps%202026-Global%20Nominee-gold?style=for-the-badge&logo=nasa&logoColor=black)](https://www.spaceappschallenge.org/2026/awards/global-nominees/)<br>
 A **crew health-monitoring** prototype for long space missions, built at the **NASA Space Apps Challenge 2026**, the world's largest annual hackathon. The team is one of **2,128 Global Nominees** out of 22,000+ teams (under 10%). Each astronaut's readings are compared to **their own baseline** rather than Earth averages, and every alert **explains** the rule that triggered it. Works **offline** (**PWA**), integrates **NASA DONKI** space-weather data, and handles a **12-minute communication delay** with Earth.<br>
 **My role:** rules engine (**Watch/Alert** detection, **radiation** dose calculation), **PWA offline mode** and deployment, plus several screens (radiation, "Why am I seeing this?", report, daily check-in).<br>
-*Built with [Azharelly](https://github.com/Azharelly), [OmarG0007](https://github.com/OmarG0007), [elkhattabimeryem8-blip](https://github.com/elkhattabimeryem8-blip) and [sofiamoita2008-hub](https://github.com/sofiamoita2008-hub).*
+*Built with [Azharelly](https://github.com/Azharelly), [OmarG0007](https://github.com/OmarG0007), [elkhattabimeryem8-blip](https://github.com/elkhattabimeryem8-blip), and [sofiamoita2008-hub](https://github.com/sofiamoita2008-hub).*
 
 </td>
 <td width="50%" valign="top">
