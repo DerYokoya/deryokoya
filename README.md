@@ -49,10 +49,10 @@ I'm a second-year Software Engineering student who loves building things that ar
 
 | Category | Technologies |
 |----------|-------------|
-| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000) ![C#](https://custom-icon-badges.demolab.com/badge/C%23-%23239120.svg?logo=cshrp&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=fff) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=fff) ![CSS](https://img.shields.io/badge/CSS-639?logo=css&logoColor=fff) |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000) ![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=fff) ![C#](https://custom-icon-badges.demolab.com/badge/C%23-%23239120.svg?logo=cshrp&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=fff) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=fff) ![CSS](https://img.shields.io/badge/CSS-639?logo=css&logoColor=fff) |
 | **Frameworks & Libraries** | ![Unity](https://img.shields.io/badge/Unity-000?logo=unity&logoColor=fff) ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=fff) ![Express.js](https://img.shields.io/badge/Express.js-%23404d59.svg?logo=express&logoColor=%2361DAFB) ![PyQt6](https://img.shields.io/badge/PyQt6-41CD52?logo=qt&logoColor=fff) ![REST API](https://img.shields.io/badge/REST%20API-FF6C37?logo=postman&logoColor=fff) ![Nodemon](https://img.shields.io/badge/Nodemon-76D04B?logo=nodemon&logoColor=fff) ![OpenRouter](https://img.shields.io/badge/OpenRouter-94A3B8?logo=openrouter&logoColor=fff) |
 | **Databases** | ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=fff) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=fff) |
-| **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=fff) ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=fff) ![Azure DevOps](https://custom-icon-badges.demolab.com/badge/Azure%20DevOps-0078D7.svg?logo=azuredevops&logoColor=white) ![Visual Studio Code](https://custom-icon-badges.demolab.com/badge/Visual%20Studio%20Code-0078d7.svg?logo=visualstudiocode&logoColor=white) ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-000?logo=intellijidea&logoColor=fff) ![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?logo=eclipseide&logoColor=fff) ![Visual Studio](https://custom-icon-badges.demolab.com/badge/Visual%20Studio-5C2D91.svg?&logo=visualstudio&logoColor=white) ![Sublime Text](https://img.shields.io/badge/Sublime%20Text-%23575757?logo=sublime-text&logoColor=important) |
+| **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=fff) ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=fff) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=fff) ![Linux](https://img.shields.io/badge/Linux%20%2F%20WSL-FCC624?logo=linux&logoColor=000) ![Azure DevOps](https://custom-icon-badges.demolab.com/badge/Azure%20DevOps-0078D7.svg?logo=azuredevops&logoColor=white) ![Visual Studio Code](https://custom-icon-badges.demolab.com/badge/Visual%20Studio%20Code-0078d7.svg?logo=visualstudiocode&logoColor=white) ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-000?logo=intellijidea&logoColor=fff) ![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?logo=eclipseide&logoColor=fff) ![Visual Studio](https://custom-icon-badges.demolab.com/badge/Visual%20Studio-5C2D91.svg?&logo=visualstudio&logoColor=white) ![Sublime Text](https://img.shields.io/badge/Sublime%20Text-%23575757?logo=sublime-text&logoColor=important) |
 
 </div>
 
@@ -76,7 +76,7 @@ A **full-stack** AI language-learning platform with conversational practice, AI-
 ### 📝 [NoteApp](https://github.com/DerYokoya/NoteApp)
 > *Python · PyQt6*
 
-[![Download App](https://img.shields.io/badge/Download-App-0A192F?style=for-the-badge)](https://github.com/DerYokoya/NoteApp/releases/tag/v1.1.0)<br>
+[![Download App](https://img.shields.io/badge/Download-App-0A192F?style=for-the-badge)](https://github.com/DerYokoya/NoteApp/releases/tag/v1.2.0)<br>
 A lightweight desktop note-taking application built with **PyQt6**, featuring an intuitive **GUI**, **persistent** document management, and compatibility with TXT and HTML files. Implemented **PDF export** functionality, a tab-based **document object model** where each file manages its own state, synchronized **state handling**, and **unit-tested** components to ensure reliability across sessions.
 
 </td>
@@ -84,10 +84,12 @@ A lightweight desktop note-taking application built with **PyQt6**, featuring an
 <tr>
 <td width="50%" valign="top">
 
-### ⚡ [H25-SIM-CIRCUIT](https://github.com/DerYokoya/H25-SIM-CIRCUIT)
-> *C# · Unity*
+### 🛠️ [devops-toolkit](https://github.com/DerYokoya/devops-toolkit)
+> *Bash · Python · GitHub Actions*
 
-A **Unity**-based real-time circuit simulation system implementing a **component-driven architecture** to model electrical circuit behavior in a 3D environment. Built simulation logic in **C#** to handle **dynamic state propagation** (current flow, resistance changes, and component failure conditions), alongside custom **ShaderLab/HLSL rendering** for real-time visual feedback. Developed in a team environment using **Git** for **version control**, including **branching** strategies, **merge conflict resolution**, and coordinated feature integration. Collaborated through structured task tracking and iterative development workflows.
+[![ShellCheck](https://github.com/DerYokoya/devops-toolkit/actions/workflows/shellcheck.yml/badge.svg?branch=main)](https://github.com/DerYokoya/devops-toolkit/actions/workflows/shellcheck.yml)
+[![Python Check](https://github.com/DerYokoya/devops-toolkit/actions/workflows/python.yml/badge.svg?branch=main)](https://github.com/DerYokoya/devops-toolkit/actions/workflows/python.yml)<br>
+A collection of **20 Bash and Python automation scripts** for **backups**, **system monitoring**, **deployment**, and **reporting**, built to run safely on a schedule with **cron**. Includes a terminal UI launcher, **dry-run-first** safety checks for destructive actions, and **CI** on every push (**ShellCheck**, **Ruff**, **pytest**). Developed and tested on **Linux (WSL 2)**.
 
 </td>
 <td width="50%" valign="top">
@@ -95,11 +97,13 @@ A **Unity**-based real-time circuit simulation system implementing a **component
 ### 🎮 [Telegram-Trivia-Bot](https://github.com/DerYokoya/Telegram-Trivia-Bot)
 > *TypeScript · Node.js · Groq*
 
-A Telegram bot that runs multiplayer trivia quizzes in group chats. Built with **TypeScript** to ensure **type safety** and improve **maintainability**, with **PostgreSQL** used for **persistent data storage**. Integrated **Groq APIs** for dynamic question generation and implemented **in-memory caching** to reduce repeated API requests and **improve response performance** for recurring categories.
+A Telegram bot that runs multiplayer trivia quizzes in group chats. Built with **TypeScript** to ensure **type safety** and improve **maintainability**, with **PostgreSQL** used for **persistent data storage**. Integrated **Groq APIs** for dynamic question generation and implemented **in-memory caching** to reduce repeated API requests and **improve response performance** for recurring categories. Feature-complete and archived as a finished project.
 
 </td>
 </tr>
 </table>
+
+> **Also:** [H25-SIM-CIRCUIT](https://github.com/DerYokoya/H25-SIM-CIRCUIT) — a team-built **Unity/C#** circuit simulator with custom shaders, developed with a shared **Git** workflow.
 
 ---
 
