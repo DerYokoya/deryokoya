@@ -96,7 +96,7 @@ A lightweight desktop note-taking application built with **PyQt6**, featuring an
 </td>
 <td width="50%" valign="top">
 
-### 🛠️ [devops-toolkit](https://github.com/DerYokoya/devops-toolkit)
+### 🛠️ [Devops Toolkit](https://github.com/DerYokoya/devops-toolkit)
 > *Bash · Python · GitHub Actions*
 
 [![ShellCheck](https://github.com/DerYokoya/devops-toolkit/actions/workflows/shellcheck.yml/badge.svg?branch=main)](https://github.com/DerYokoya/devops-toolkit/actions/workflows/shellcheck.yml)
