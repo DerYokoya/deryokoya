@@ -94,16 +94,16 @@ Une collection de **20 scripts d'automatisation Bash et Python** pour les **sauv
 </td>
 <td width="50%" valign="top">
 
-### 🎮 [Telegram-Trivia-Bot](https://github.com/DerYokoya/Telegram-Trivia-Bot)
-> *TypeScript · Node.js · Groq*
+### 🚀 [VitalisX](https://github.com/Azharelly/VitalisX)
+> *TypeScript · React · Vite · Dexie/IndexedDB · NASA DONKI*
 
-Un bot Telegram qui organise des quiz multijoueurs dans des discussions de groupe. Développé avec **TypeScript** pour garantir la **sécurité des types** et améliorer la **maintenabilité**, avec **PostgreSQL** utilisé pour le **stockage persistant des données**. Intégration des **API Groq** pour la génération dynamique de questions et mise en place d'une **mise en cache en mémoire** afin de réduire les requêtes API répétitives et d'**améliorer les performances de réponse** pour les catégories récurrentes. Projet terminé et archivé.
+[![Démonstration en direct](https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge)](https://vitalisx.vercel.app)
+[![Global Nominee 2026](https://img.shields.io/badge/NASA%20Space%20Apps%202026-Global%20Nominee-gold?style=for-the-badge&logo=nasa&logoColor=black)](https://www.spaceappschallenge.org/2026/awards/global-nominees/)<br>
+Un prototype de **surveillance de la santé d'un équipage** en mission spatiale, réalisé lors du **NASA Space Apps Challenge 2026**, le plus grand hackathon mondial annuel. L'équipe figure parmi les **2 128 Global Nominees** sur plus de 22 000 équipes (moins de 10 %). Les mesures de chaque astronaute sont comparées à **leur propre normale** plutôt qu'à des moyennes terrestres, et chaque alerte **explique** la règle qui l'a déclenchée. Fonctionne **hors ligne** (**PWA**), intègre les données **NASA DONKI** et gère un **décalage de communication de 12 minutes** avec la Terre.<br>
+**Mon rôle :** moteur de règles (détection **Watch/Alert**, calcul de la dose de **radiation**), mode **hors ligne PWA** et déploiement, ainsi que plusieurs écrans (radiation, « Pourquoi ? », rapport, bilan quotidien).<br>
+*En équipe avec [Azharelly](https://github.com/Azharelly), [OmarG0007](https://github.com/OmarG0007), [elkhattabimeryem8-blip](https://github.com/elkhattabimeryem8-blip) et [sofiamoita2008-hub](https://github.com/sofiamoita2008-hub).*
 
 </td>
-</tr>
-</table>
-
-> **Aussi :** [H25-SIM-CIRCUIT](https://github.com/DerYokoya/H25-SIM-CIRCUIT) — un simulateur de circuits **Unity/C#** réalisé en équipe, avec des shaders personnalisés et un workflow **Git** partagé.
 
 ---
 
