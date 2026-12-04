@@ -76,7 +76,7 @@ A **crew health-monitoring** prototype for long space missions, built at the **N
 </td>
 <td width="50%" valign="top">
 
-### 🤖 [AI-Language-Learning](https://github.com/DerYokoya/AI-Language-Learning)
+### 🤖 [AI Language Learning](https://github.com/DerYokoya/AI-Language-Learning)
 > *JavaScript · REST API · Node.js · Express.js · PostgreSQL · OpenRouter*
 
 [![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge)](https://ai-language-learning.onrender.com/)<br>
