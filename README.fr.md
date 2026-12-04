@@ -64,6 +64,18 @@ Je suis étudiant en deuxième année de génie logiciel et j'adore créer des c
 <tr>
 <td width="50%" valign="top">
 
+### 🚀 [VitalisX](https://github.com/Azharelly/VitalisX)
+> *TypeScript · React · Vite · Dexie/IndexedDB · NASA DONKI*
+
+[![Démonstration en direct](https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge)](https://vitalisx.vercel.app)
+[![Global Nominee 2026](https://img.shields.io/badge/NASA%20Space%20Apps%202026-Global%20Nominee-gold?style=for-the-badge&logo=nasa&logoColor=black)](https://www.spaceappschallenge.org/2026/awards/global-nominees/)<br>
+Un prototype de **surveillance de la santé d'un équipage** en mission spatiale, réalisé lors du **NASA Space Apps Challenge 2026**, le plus grand hackathon mondial annuel. L'équipe figure parmi les **2 128 Global Nominees** sur plus de 22 000 équipes (moins de 10 %). Les mesures de chaque astronaute sont comparées à **leur propre normale** plutôt qu'à des moyennes terrestres, et chaque alerte **explique** la règle qui l'a déclenchée. Fonctionne **hors ligne** (**PWA**), intègre les données de météorologie spatiale **NASA DONKI** et gère un **décalage de communication de 12 minutes** avec la Terre.<br>
+**Mon rôle :** moteur de règles (détection **Watch/Alert**, calcul de la dose de **radiation**), mode **hors ligne PWA** et déploiement, ainsi que plusieurs écrans (radiation, « Pourquoi est-ce que je vois ça ? », rapport, bilan quotidien).<br>
+*En équipe avec [Azharelly](https://github.com/Azharelly), [OmarG0007](https://github.com/OmarG0007), [elkhattabimeryem8-blip](https://github.com/elkhattabimeryem8-blip) et [sofiamoita2008-hub](https://github.com/sofiamoita2008-hub).*
+
+</td>
+<td width="50%" valign="top">
+
 ### 🤖 [Apprentissage des langues par l'IA](https://github.com/DerYokoya/AI-Language-Learning)
 > *JavaScript · API REST · Node.js · Express.js · PostgreSQL · OpenRouter*
 
@@ -71,6 +83,8 @@ Je suis étudiant en deuxième année de génie logiciel et j'adore créer des c
 Une plateforme **full-stack** d'apprentissage des langues basée sur l'IA, proposant des exercices de conversation, des fiches de révision générées par l'IA, un système d'authentification et un suivi **persistant** des progrès. J'ai conçu des **API REST** avec **Express.js** et **PostgreSQL** tout en gérant la structuration des réponses générées par l'IA, la **gestion de l'état** et une **interface utilisateur responsive** sur tous les appareils.
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 📝 [NoteApp](https://github.com/DerYokoya/NoteApp)
@@ -80,11 +94,9 @@ Une plateforme **full-stack** d'apprentissage des langues basée sur l'IA, propo
 Une application de prise de notes légère pour ordinateur de bureau, développée avec **PyQt6**, dotée d'une **interface graphique** intuitive, d'une gestion **persistante** des documents et d'une compatibilité avec les fichiers TXT et HTML. Elle intègre une fonctionnalité d'**exportation au format PDF**, un **modèle d'objet de document** basé sur des onglets où chaque fichier gère son propre état, une **gestion synchronisée des états**, ainsi que des composants **testés unitairement** pour garantir la fiabilité d'une session à l'autre.
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
-### 🛠️ [devops-toolkit](https://github.com/DerYokoya/devops-toolkit)
+### 🛠️ [Devops Toolkit](https://github.com/DerYokoya/devops-toolkit)
 > *Bash · Python · GitHub Actions*
 
 [![ShellCheck](https://github.com/DerYokoya/devops-toolkit/actions/workflows/shellcheck.yml/badge.svg?branch=main)](https://github.com/DerYokoya/devops-toolkit/actions/workflows/shellcheck.yml)
@@ -92,18 +104,10 @@ Une application de prise de notes légère pour ordinateur de bureau, développ�
 Une collection de **20 scripts d'automatisation Bash et Python** pour les **sauvegardes**, la **surveillance système**, le **déploiement** et la **production de rapports**, conçus pour s'exécuter en toute sécurité de façon planifiée avec **cron**. Comprend un lanceur en interface terminal, des vérifications de sécurité **dry-run d'abord** pour les actions destructrices et une **CI** à chaque push (**ShellCheck**, **Ruff**, **pytest**). Développé et testé sous **Linux (WSL 2)**.
 
 </td>
-<td width="50%" valign="top">
+</tr>
+</table>
 
-### 🚀 [VitalisX](https://github.com/Azharelly/VitalisX)
-> *TypeScript · React · Vite · Dexie/IndexedDB · NASA DONKI*
-
-[![Démonstration en direct](https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge)](https://vitalisx.vercel.app)
-[![Global Nominee 2026](https://img.shields.io/badge/NASA%20Space%20Apps%202026-Global%20Nominee-gold?style=for-the-badge&logo=nasa&logoColor=black)](https://www.spaceappschallenge.org/2026/awards/global-nominees/)<br>
-Un prototype de **surveillance de la santé d'un équipage** en mission spatiale, réalisé lors du **NASA Space Apps Challenge 2026**, le plus grand hackathon mondial annuel. L'équipe figure parmi les **2 128 Global Nominees** sur plus de 22 000 équipes (moins de 10 %). Les mesures de chaque astronaute sont comparées à **leur propre normale** plutôt qu'à des moyennes terrestres, et chaque alerte **explique** la règle qui l'a déclenchée. Fonctionne **hors ligne** (**PWA**), intègre les données **NASA DONKI** et gère un **décalage de communication de 12 minutes** avec la Terre.<br>
-**Mon rôle :** moteur de règles (détection **Watch/Alert**, calcul de la dose de **radiation**), mode **hors ligne PWA** et déploiement, ainsi que plusieurs écrans (radiation, « Pourquoi ? », rapport, bilan quotidien).<br>
-*En équipe avec [Azharelly](https://github.com/Azharelly), [OmarG0007](https://github.com/OmarG0007), [elkhattabimeryem8-blip](https://github.com/elkhattabimeryem8-blip) et [sofiamoita2008-hub](https://github.com/sofiamoita2008-hub).*
-
-</td>
+> **Aussi :** [H25-SIM-CIRCUIT](https://github.com/DerYokoya/H25-SIM-CIRCUIT) — un simulateur de circuits développé en équipe avec **Unity/C#**, comprenant des shaders personnalisés et un flux de travail **Git** partagé.
 
 ---
 
