@@ -99,8 +99,9 @@ A lightweight desktop note-taking application built with **PyQt6**, featuring an
 ### 🛠️ [Devops Toolkit](https://github.com/DerYokoya/devops-toolkit)
 > *Bash · Python · GitHub Actions*
 
+[![Release](https://img.shields.io/github/v/release/DerYokoya/devops-toolkit?style=for-the-badge)](https://github.com/DerYokoya/devops-toolkit/releases/latest)<br>
 [![ShellCheck](https://github.com/DerYokoya/devops-toolkit/actions/workflows/shellcheck.yml/badge.svg?branch=main)](https://github.com/DerYokoya/devops-toolkit/actions/workflows/shellcheck.yml)
-[![Python Check](https://github.com/DerYokoya/devops-toolkit/actions/workflows/python.yml/badge.svg?branch=main)](https://github.com/DerYokoya/devops-toolkit/actions/workflows/python.yml)<br>
+[![Python Check](https://github.com/DerYokoya/devops-toolkit/actions/workflows/python.yml/badge.svg?branch=main)](https://github.com/DerYokoya/devops-toolkit/actions/workflows/python.yml)
 A collection of **20 Bash and Python automation scripts** for **backups**, **system monitoring**, **deployment**, and **reporting**, built to run safely on a schedule with **cron**. Includes a terminal UI launcher, **dry-run-first** safety checks for destructive actions, and **CI** on every push (**ShellCheck**, **Ruff**, **pytest**). Developed and tested on **Linux (WSL 2)**.
 
 </td>
