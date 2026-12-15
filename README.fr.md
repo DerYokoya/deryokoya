@@ -68,9 +68,14 @@ Je suis étudiant en deuxième année de génie logiciel et j'adore créer des c
 > *TypeScript · React · Vite · Dexie/IndexedDB · NASA DONKI*
 
 [![Démonstration en direct](https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge)](https://vitalisx.vercel.app)
-[![Global Nominee 2026](https://img.shields.io/badge/NASA%20Space%20Apps%202026-Global%20Nominee-gold?style=for-the-badge&logo=nasa&logoColor=black)](https://www.spaceappschallenge.org/2026/awards/global-nominees/)<br>
-Un prototype de **surveillance de la santé d'un équipage** en mission spatiale, réalisé lors du **NASA Space Apps Challenge 2026**, le plus grand hackathon mondial annuel. L'équipe figure parmi les **2 128 Global Nominees** sur plus de 22 000 équipes (moins de 10 %). Les mesures de chaque astronaute sont comparées à **leur propre normale** plutôt qu'à des moyennes terrestres, et chaque alerte **explique** la règle qui l'a déclenchée. Fonctionne **hors ligne** (**PWA**), intègre les données de météorologie spatiale **NASA DONKI** et gère un **décalage de communication de 12 minutes** avec la Terre.<br>
-**Mon rôle :** moteur de règles (détection **Watch/Alert**, calcul de la dose de **radiation**), mode **hors ligne PWA** et déploiement, ainsi que plusieurs écrans (radiation, « Pourquoi est-ce que je vois ça ? », rapport, bilan quotidien).<br>
+[![Global Nominee 2026](https://img.shields.io/badge/NASA%20Space%20Apps%202026-Global%20Nominee-gold?style=for-the-badge&logo=nasa&logoColor=black)](https://www.spaceappschallenge.org/2026/awards/global-nominees/)
+
+Un prototype de **surveillance de la santé d'un équipage** pour les longues missions spatiales, réalisé en **48 heures** lors du **NASA Space Apps Challenge 2026**, le plus grand hackathon mondial annuel. L'équipe figure parmi les **2 128 Global Nominees** sur plus de 22 000 équipes (moins de 10 %). Les mesures de chaque astronaute sont comparées à **leur propre normale** plutôt qu'à des moyennes terrestres, et chaque alerte **explique** la règle qui l'a déclenchée. Fonctionne **hors ligne** (**PWA**), intègre les données de météorologie spatiale **NASA DONKI** et gère un **décalage de communication de 12 minutes** avec la Terre.
+
+**Mon rôle :** moteur de règles (détection **Watch/Alert**, calcul de la dose de **radiation**), mode **hors ligne PWA** et déploiement, ainsi que plusieurs écrans (radiation, « Pourquoi est-ce que je vois ça ? », rapport, bilan quotidien).
+
+**En chiffres :** 7 règles de signalement, normales personnelles sur 10 mesures de santé, Lighthouse 100 en Accessibilité / 100 en Bonnes pratiques / 93 en Performance.
+
 *En équipe avec [Azharelly](https://github.com/Azharelly), [OmarG0007](https://github.com/OmarG0007), [elkhattabimeryem8-blip](https://github.com/elkhattabimeryem8-blip) et [sofiamoita2008-hub](https://github.com/sofiamoita2008-hub).*
 
 </td>
