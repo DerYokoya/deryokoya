@@ -101,7 +101,7 @@ Une application de prise de notes légère pour ordinateur de bureau, développ�
 </td>
 <td width="50%" valign="top">
 
-### 🛠️ [Devops Toolkit](https://github.com/DerYokoya/devops-toolkit)
+### 🛠️ [DevOps Toolkit](https://github.com/DerYokoya/devops-toolkit)
 > *Bash · Python · GitHub Actions*
 
 [![Version](https://img.shields.io/github/v/release/DerYokoya/devops-toolkit?style=for-the-badge)](https://github.com/DerYokoya/devops-toolkit/releases/latest)<br>
