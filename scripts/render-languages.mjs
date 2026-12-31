@@ -47,24 +47,29 @@ const bar = langs.map((l) => {
   return rect;
 }).join("");
 
-const legend = langs.map((l, i) => {
+const legendFor = (label) => langs.map((l, i) => {
   const lx = 30 + (i % 2) * 252;
   const ly = 126 + Math.floor(i / 2) * 28;
-  return `<circle cx="${lx + 5}" cy="${ly - 5}" r="5" fill="${l.color}"/><text x="${lx + 18}" y="${ly}" fill="#e4f0fc">${esc(l.name)}</text><text x="${lx + 228}" y="${ly}" text-anchor="end" fill="#8aa8c8">${(l.share * 100).toFixed(1)}%</text>`;
+  return `<circle cx="${lx + 5}" cy="${ly - 5}" r="5" fill="${l.color}"/><text x="${lx + 18}" y="${ly}" fill="#e4f0fc">${esc(label.name(l.name))}</text><text x="${lx + 228}" y="${ly}" text-anchor="end" fill="#8aa8c8">${label.pct((l.share * 100).toFixed(1))}</text>`;
 }).join("\n");
 
-const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="540" height="${height}" viewBox="0 0 540 ${height}" font-family="Cinzel, 'Trajan Pro', Georgia, serif" font-size="14">
+const draw = (title, subtitle, legend) => `<svg xmlns="http://www.w3.org/2000/svg" width="540" height="${height}" viewBox="0 0 540 ${height}" font-family="Cinzel, 'Trajan Pro', Georgia, serif" font-size="14">
 <defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#141b24"/><stop offset="1" stop-color="#080b0e"/></linearGradient><clipPath id="c"><rect x="30" y="82" width="480" height="12" rx="6"/></clipPath></defs>
 <rect x="4" y="4" width="532" height="${height - 8}" fill="url(#b)" stroke="#8a9aaa" stroke-width="1.5"/>
 <rect x="9" y="9" width="522" height="${height - 18}" fill="none" stroke="#7896b4" stroke-opacity=".22"/>
 <path d="M4 4h20L4 24zM536 ${height - 4}h-20l20-20z" fill="#c8d8e8"/>
-<text x="30" y="43" font-size="20" font-weight="600" letter-spacing="1" fill="#e4f0fc">Most Used Languages</text>
-<text x="30" y="64" font-size="12" font-style="italic" fill="#7f9ab5">Public repositories</text>
+<text x="30" y="43" font-size="20" font-weight="600" letter-spacing="1" fill="#e4f0fc">${title}</text>
+<text x="30" y="64" font-size="12" font-style="italic" fill="#7f9ab5">${subtitle}</text>
 <g clip-path="url(#c)">${bar}</g>
 ${legend}
 </svg>
 `;
 
 mkdirSync(resolve(root, "assets"), { recursive: true });
-writeFileSync(resolve(root, "assets/languages.svg"), svg);
+writeFileSync(resolve(root, "assets/languages.svg"), draw(
+  "Most Used Languages", "Public repositories",
+  legendFor({ name: (n) => n, pct: (v) => `${v}%` })));
+writeFileSync(resolve(root, "assets/languages.fr.svg"), draw(
+  "Langages les plus utilisés", "Repos publics",
+  legendFor({ name: (n) => (n === "Other" ? "Autres" : n), pct: (v) => `${v.replace(".", ",")} %` })));
 console.log(langs.map((l) => `${l.name} ${(l.share * 100).toFixed(1)}%`).join(", "));

@@ -73,16 +73,20 @@ function button(p) {
 </svg>`;
 }
 
-const images = [];
-const buttons = [];
-for (const p of projects) {
-  writeFileSync(resolve(outDir, `${p.slug}.svg`), card(p));
-  images.push(`<a href="${p.url}"><img src="./assets/cards/${p.slug}.svg" width="400" alt="${esc(p.alt)}"></a>`);
-  console.log(`wrote assets/cards/${p.slug}.svg`);
-  if (p.demo) {
-    writeFileSync(resolve(outDir, `${p.slug}-demo.svg`), button(p));
-    buttons.push(`<a href="${p.demo.url}"><img src="./assets/cards/${p.slug}-demo.svg" width="195" alt="${esc(`${p.title}: ${p.demo.label}`)}"></a>`);
-    console.log(`wrote assets/cards/${p.slug}-demo.svg`);
+// English cards are <slug>.svg, French ones are <slug>.fr.svg
+for (const lang of ["en", "fr"]) {
+  const ext = lang === "en" ? "svg" : "fr.svg";
+  const images = [];
+  const buttons = [];
+  for (const base of projects) {
+    const p = lang === "en" ? base : { ...base, ...base.fr };
+    if (lang !== "en" && base.demo) p.demo = { ...base.demo, label: base.fr?.demoLabel ?? base.demo.label };
+    writeFileSync(resolve(outDir, `${p.slug}.${ext}`), card(p));
+    images.push(`<a href="${p.url}"><img src="./assets/cards/${p.slug}.${ext}" width="400" alt="${esc(p.alt)}"></a>`);
+    if (p.demo) {
+      writeFileSync(resolve(outDir, `${p.slug}-demo.${ext}`), button(p));
+      buttons.push(`<a href="${p.demo.url}"><img src="./assets/cards/${p.slug}-demo.${ext}" width="195" alt="${esc(`${p.title}: ${p.demo.label}`)}"></a>`);
+    }
   }
+  console.log(`\n<!-- paste into ${lang === "en" ? "README.md" : "README.fr.md"} -->\n<p align="center">\n${images.join("\n")}\n</p>\n<p align="center">\n${buttons.join("\n")}\n</p>`);
 }
-console.log(`\n<!-- paste into README -->\n<p align="center">\n${images.join("\n")}\n</p>\n<p align="center">\n${buttons.join("\n")}\n</p>`);

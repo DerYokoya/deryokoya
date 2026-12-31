@@ -7,8 +7,17 @@
     "description": "Offline crew health monitoring for long\nspace missions. Readings are compared to\neach astronaut's own baseline, and every\nalert explains the rule that triggered it.",
     "footer": "NASA Space Apps 2026 Global Nominee",
     "url": "https://github.com/Azharelly/VitalisX",
-    "demo": { "label": "Live demo", "url": "https://vitalisx.vercel.app/" },
-    "alt": "VitalisX: offline crew health monitoring for long space missions. NASA Space Apps 2026 Global Nominee."
+    "demo": {
+      "label": "Live demo",
+      "url": "https://vitalisx.vercel.app/"
+    },
+    "alt": "VitalisX: offline crew health monitoring for long space missions. NASA Space Apps 2026 Global Nominee.",
+    "fr": {
+      "description": "Suivi hors ligne de la santé d’équipage\npour les longues missions spatiales.\nChacun est comparé à sa propre normale,\net chaque alerte explique sa règle.",
+      "footer": "Global Nominee NASA Space Apps 2026",
+      "alt": "VitalisX : suivi hors ligne de la santé d’un équipage pour les longues missions spatiales. Global Nominee NASA Space Apps 2026.",
+      "demoLabel": "Démo en direct"
+    }
   },
   {
     "slug": "language",
@@ -18,8 +27,18 @@
     "description": "A full-stack platform for conversation\npractice and AI-generated flashcards,\nwith accounts and progress tracking\nthat persists between sessions.",
     "footer": "Full-stack web app",
     "url": "https://github.com/DerYokoya/AI-Language-Learning",
-    "demo": { "label": "Live demo", "url": "https://ai-language-learning.onrender.com/" },
-    "alt": "AI Language Learning: full-stack conversation practice and AI-generated flashcards."
+    "demo": {
+      "label": "Live demo",
+      "url": "https://ai-language-learning.onrender.com/"
+    },
+    "alt": "AI Language Learning: full-stack conversation practice and AI-generated flashcards.",
+    "fr": {
+      "title": "Langues avec l’IA",
+      "description": "Une plateforme full-stack de conversation\net de fiches générées par l’IA, avec\ncomptes et suivi des progrès conservé\nd’une session à l’autre.",
+      "footer": "Application web full-stack",
+      "alt": "Langues avec l’IA : conversation et fiches de révision générées par l’IA.",
+      "demoLabel": "Démo en direct"
+    }
   },
   {
     "slug": "noteapp",
@@ -29,8 +48,17 @@
     "description": "A lightweight desktop note-taking app\nwith tabbed documents, TXT and HTML\nsupport, PDF export, and unit-tested\ncomponents.",
     "footer": "Desktop app",
     "url": "https://github.com/DerYokoya/NoteApp",
-    "demo": { "label": "Download v1.2.0", "url": "https://github.com/DerYokoya/NoteApp/releases/tag/v1.2.0" },
-    "alt": "NoteApp: PyQt6 desktop note-taking app with PDF export."
+    "demo": {
+      "label": "Download v1.2.0",
+      "url": "https://github.com/DerYokoya/NoteApp/releases/tag/v1.2.0"
+    },
+    "alt": "NoteApp: PyQt6 desktop note-taking app with PDF export.",
+    "fr": {
+      "description": "Une application de notes légère pour le\nbureau : onglets, fichiers TXT et HTML,\nexport PDF et composants testés\nunitairement.",
+      "footer": "Application de bureau",
+      "alt": "NoteApp : application de prise de notes PyQt6 avec export PDF.",
+      "demoLabel": "Télécharger v1.2.0"
+    }
   },
   {
     "slug": "devops",
@@ -40,7 +68,16 @@
     "description": "21 automation scripts for backups,\nmonitoring, deployment, and reporting.\nCron-friendly, dry-run first for destructive\nactions, and checked in CI on every push.",
     "footer": "21 scripts",
     "url": "https://github.com/DerYokoya/devops-toolkit",
-    "demo": { "label": "Latest release", "url": "https://github.com/DerYokoya/devops-toolkit/releases/latest" },
-    "alt": "DevOps Toolkit: 21 Bash and Python automation scripts."
+    "demo": {
+      "label": "Latest release",
+      "url": "https://github.com/DerYokoya/devops-toolkit/releases/latest"
+    },
+    "alt": "DevOps Toolkit: 21 Bash and Python automation scripts.",
+    "fr": {
+      "description": "21 scripts pour les sauvegardes, la\nsurveillance, le déploiement et les\nrapports. Compatibles cron, dry-run avant\ntoute action destructrice, CI à chaque push.",
+      "footer": "21 scripts",
+      "alt": "DevOps Toolkit : 21 scripts d’automatisation Bash et Python.",
+      "demoLabel": "Dernière version"
+    }
   }
 ]
