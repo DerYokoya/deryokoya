@@ -1,5 +1,6 @@
 {
   "scripts": {
-    "cards": "node scripts/render-cards.mjs"
+    "cards": "node scripts/render-cards.mjs",
+    "languages": "node scripts/render-languages.mjs"
   }
 }
