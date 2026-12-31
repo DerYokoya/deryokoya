@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "vitalisx",
+    "title": "VitalisX",
+    "icon": "pulse",
+    "stack": "TypeScript, React, Vite, Dexie, NASA DONKI",
+    "description": "Offline crew health monitoring for long space missions. Readings are compared to each astronaut's own baseline, and every alert explains the rule that triggered it.",
+    "footer": "NASA Space Apps 2026 Global Nominee",
+    "url": "https://github.com/Azharelly/VitalisX",
+    "alt": "VitalisX: offline crew health monitoring for long space missions. NASA Space Apps 2026 Global Nominee."
+  },
+  {
+    "slug": "language",
+    "title": "AI Language Learning",
+    "icon": "chat",
+    "stack": "JavaScript, Express, PostgreSQL, OpenRouter",
+    "description": "A full-stack platform for conversation practice and AI-generated flashcards, with accounts and progress tracking that persists between sessions.",
+    "footer": "Full-stack web app",
+    "url": "https://github.com/DerYokoya/AI-Language-Learning",
+    "alt": "AI Language Learning: full-stack conversation practice and AI-generated flashcards."
+  },
+  {
+    "slug": "noteapp",
+    "title": "NoteApp",
+    "icon": "quill",
+    "stack": "Python, PyQt6",
+    "description": "A lightweight desktop note-taking app with tabbed documents, TXT and HTML support, PDF export, and unit-tested components.",
+    "footer": "Desktop app",
+    "url": "https://github.com/DerYokoya/NoteApp",
+    "alt": "NoteApp: PyQt6 desktop note-taking app with PDF export."
+  },
+  {
+    "slug": "devops",
+    "title": "DevOps Toolkit",
+    "icon": "terminal",
+    "stack": "Bash, Python, GitHub Actions",
+    "description": "20 automation scripts for backups, monitoring, deployment, and reporting. Cron-friendly, dry-run first for destructive actions, and checked in CI on every push.",
+    "footer": "20 scripts",
+    "url": "https://github.com/DerYokoya/devops-toolkit",
+    "alt": "DevOps Toolkit: 20 Bash and Python automation scripts."
+  }
+]

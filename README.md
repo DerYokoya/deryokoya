@@ -38,61 +38,16 @@ Second-year Software Engineering student focused on full-stack development and A
 
 ## Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<p align="center">
+<a href="https://github.com/Azharelly/VitalisX"><img src="./assets/cards/vitalisx.svg" width="400" alt="VitalisX: offline crew health monitoring for long space missions. NASA Space Apps 2026 Global Nominee."></a>
+<a href="https://github.com/DerYokoya/AI-Language-Learning"><img src="./assets/cards/language.svg" width="400" alt="AI Language Learning: full-stack conversation practice and AI-generated flashcards."></a>
+<a href="https://github.com/DerYokoya/NoteApp"><img src="./assets/cards/noteapp.svg" width="400" alt="NoteApp: PyQt6 desktop note-taking app with PDF export."></a>
+<a href="https://github.com/DerYokoya/devops-toolkit"><img src="./assets/cards/devops.svg" width="400" alt="DevOps Toolkit: 20 Bash and Python automation scripts."></a>
+</p>
 
-### 🚀 [VitalisX](https://github.com/Azharelly/VitalisX)
-> *TypeScript · React · Vite · Dexie/IndexedDB · NASA DONKI*
+> **My role on VitalisX:** rules engine (Watch/Alert detection, radiation dose calculation), PWA offline mode and deployment, plus several screens (radiation, "Why am I seeing this?", report, daily check-in). Built in 48 hours; one of [2,128 Global Nominees](https://www.spaceappschallenge.org/2026/awards/global-nominees/) out of 22,000+ teams. 7 flag rules, personal baselines across 10 health measures, 12-minute communication delay, Lighthouse 100 Accessibility / 100 Best Practices / 93 Performance.
 
-[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge)](https://vitalisx.vercel.app)
-[![Global Nominee 2026](https://img.shields.io/badge/NASA%20Space%20Apps%202026-Global%20Nominee-gold?style=for-the-badge&logo=nasa&logoColor=black)](https://www.spaceappschallenge.org/2026/awards/global-nominees/)
-
-A **crew health-monitoring** prototype for long space missions, built in **48 hours** at the **NASA Space Apps Challenge 2026**, the world's largest annual hackathon. The team is one of **2,128 Global Nominees** out of 22,000+ teams (under 10%). Each astronaut's readings are compared to **their own baseline** rather than Earth averages, and every alert **explains** the rule that triggered it. Works **offline** (**PWA**), integrates **NASA DONKI** space-weather data, and handles a **12-minute communication delay** with Earth.
-
-**My role:** rules engine (**Watch/Alert** detection, **radiation** dose calculation), **PWA offline mode** and deployment, plus several screens (radiation, "Why am I seeing this?", report, daily check-in).
-
-**By the numbers:** 7 flag rules, personal baselines across 10 health measures, Lighthouse 100 Accessibility / 100 Best Practices / 93 Performance.
-
-*Built with [Azharelly](https://github.com/Azharelly), [OmarG0007](https://github.com/OmarG0007), [elkhattabimeryem8-blip](https://github.com/elkhattabimeryem8-blip), and [sofiamoita2008-hub](https://github.com/sofiamoita2008-hub).*
-
-</td>
-<td width="50%" valign="top">
-
-### 🤖 [AI Language Learning](https://github.com/DerYokoya/AI-Language-Learning)
-> *JavaScript · REST API · Node.js · Express.js · PostgreSQL · OpenRouter*
-
-[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge)](https://ai-language-learning.onrender.com/)<br>
-A **full-stack** AI language-learning platform with conversational practice, AI-generated flashcards, authentication, and **persistent** progress tracking. Designed **REST APIs** with **Express.js** and **PostgreSQL** while handling AI response structuring, **state management**, and **responsive UI** across devices.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📝 [NoteApp](https://github.com/DerYokoya/NoteApp)
-> *Python · PyQt6*
-
-[![Download App](https://img.shields.io/badge/Download-App-0A192F?style=for-the-badge)](https://github.com/DerYokoya/NoteApp/releases/tag/v1.2.0)<br>
-A lightweight desktop note-taking application built with **PyQt6**, featuring an intuitive **GUI**, **persistent** document management, and compatibility with TXT and HTML files. Implemented **PDF export** functionality, a tab-based **document object model** where each file manages its own state, synchronized **state handling**, and **unit-tested** components to ensure reliability across sessions.
-
-</td>
-<td width="50%" valign="top">
-
-### 🛠️ [DevOps Toolkit](https://github.com/DerYokoya/devops-toolkit)
-> *Bash · Python · GitHub Actions*
-
-[![Release](https://img.shields.io/github/v/release/DerYokoya/devops-toolkit?style=for-the-badge)](https://github.com/DerYokoya/devops-toolkit/releases/latest)<br>
-[![ShellCheck](https://github.com/DerYokoya/devops-toolkit/actions/workflows/shellcheck.yml/badge.svg?branch=main)](https://github.com/DerYokoya/devops-toolkit/actions/workflows/shellcheck.yml)
-[![Python Check](https://github.com/DerYokoya/devops-toolkit/actions/workflows/python.yml/badge.svg?branch=main)](https://github.com/DerYokoya/devops-toolkit/actions/workflows/python.yml)
-![macOS Check](https://github.com/DerYokoya/devops-toolkit/actions/workflows/macos.yml/badge.svg?branch=main)<br>
-A collection of **20 Bash and Python automation scripts** for **backups**, **system monitoring**, **deployment**, and **reporting**, built to run safely on a schedule with **cron**. Includes a terminal UI launcher, **dry-run-first** safety checks for destructive actions, and **CI** on every push (**ShellCheck**, **Ruff**, **pytest**). Developed and tested on **Linux (WSL 2)**.
-
-</td>
-</tr>
-</table>
-
----
+Built with [Azharelly](https://github.com/Azharelly), [OmarG0007](https://github.com/OmarG0007), [elkhattabimeryem8-blip](https://github.com/elkhattabimeryem8-blip), and [sofiamoita2008-hub](https://github.com/sofiamoita2008-hub).
 
 ## What I'm Currently Up To
 
