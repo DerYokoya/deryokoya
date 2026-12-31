@@ -59,7 +59,7 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="540" height="${heigh
 <rect x="9" y="9" width="522" height="${height - 18}" fill="none" stroke="#7896b4" stroke-opacity=".22"/>
 <path d="M4 4h20L4 24zM536 ${height - 4}h-20l20-20z" fill="#c8d8e8"/>
 <text x="30" y="43" font-size="20" font-weight="600" letter-spacing="1" fill="#e4f0fc">Most Used Languages</text>
-<text x="30" y="64" font-size="12" font-style="italic" fill="#7f9ab5">Archive of Hallownest · public repositories</text>
+<text x="30" y="64" font-size="12" font-style="italic" fill="#7f9ab5">Public repositories</text>
 <g clip-path="url(#c)">${bar}</g>
 ${legend}
 </svg>
