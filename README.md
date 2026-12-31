@@ -92,6 +92,6 @@ Second-year Software Engineering student focused on full-stack development and A
 
 <div align="center">
 
-<div style="text-align: center; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #fff; background: linear-gradient(135deg, #0b1018, #13202f, #1b2c44); padding: 20px; border-radius: 15px; box-shadow: 0 8px 16px rgba(0,0,0,0.3);">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1b2c44,50:13202f,100:0b1018&height=100&section=footer" width="100%"/>
 
 </div>
