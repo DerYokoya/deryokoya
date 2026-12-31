@@ -108,7 +108,7 @@ Une application de prise de notes légère pour ordinateur de bureau, développ�
 [![ShellCheck](https://github.com/DerYokoya/devops-toolkit/actions/workflows/shellcheck.yml/badge.svg?branch=main)](https://github.com/DerYokoya/devops-toolkit/actions/workflows/shellcheck.yml)
 [![Python Check](https://github.com/DerYokoya/devops-toolkit/actions/workflows/python.yml/badge.svg?branch=main)](https://github.com/DerYokoya/devops-toolkit/actions/workflows/python.yml)
 ![macOS Check](https://github.com/DerYokoya/devops-toolkit/actions/workflows/macos.yml/badge.svg?branch=main)<br>
-Une collection de **20 scripts d'automatisation Bash et Python** pour les **sauvegardes**, la **surveillance système**, le **déploiement** et la **production de rapports**, conçus pour s'exécuter en toute sécurité de façon planifiée avec **cron**. Comprend un lanceur en interface terminal, des vérifications de sécurité **dry-run d'abord** pour les actions destructrices et une **CI** à chaque push (**ShellCheck**, **Ruff**, **pytest**). Développé et testé sous **Linux (WSL 2)**.
+Une collection de **21 scripts d'automatisation Bash et Python** pour les **sauvegardes**, la **surveillance système**, le **déploiement** et la **production de rapports**, conçus pour s'exécuter en toute sécurité de façon planifiée avec **cron**. Comprend un lanceur en interface terminal, des vérifications de sécurité **dry-run d'abord** pour les actions destructrices et une **CI** à chaque push (**ShellCheck**, **Ruff**, **pytest**). Développé et testé sous **Linux (WSL 2)**.
 
 </td>
 </tr>

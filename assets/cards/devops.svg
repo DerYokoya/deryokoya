@@ -9,7 +9,7 @@
 <text x="30" y="108" font-size="27" font-weight="600" letter-spacing="1" fill="#e4f0fc">DevOps Toolkit</text>
 <path d="M30 130l7-9 5 9 5-9 5 9 5-9 7 9" fill="none" stroke="#6a8aaa" stroke-width="1.3"/>
 <text x="30" y="153" font-size="13" font-style="italic" fill="#7f9ab5">Bash, Python, GitHub Actions</text>
-<text x="30" y="180" font-size="16" fill="#a9bdd1">20 automation scripts for backups,</text><text x="30" y="205" font-size="16" fill="#a9bdd1">monitoring, deployment, and reporting.</text><text x="30" y="230" font-size="16" fill="#a9bdd1">Cron-friendly, dry-run first for destructive</text><text x="30" y="255" font-size="16" fill="#a9bdd1">actions, and checked in CI on every push.</text>
+<text x="30" y="180" font-size="16" fill="#a9bdd1">21 automation scripts for backups,</text><text x="30" y="205" font-size="16" fill="#a9bdd1">monitoring, deployment, and reporting.</text><text x="30" y="230" font-size="16" fill="#a9bdd1">Cron-friendly, dry-run first for destructive</text><text x="30" y="255" font-size="16" fill="#a9bdd1">actions, and checked in CI on every push.</text>
 <path d="M30 285h360" stroke="#7896b4" stroke-opacity=".3"/>
-<text x="30" y="311" font-size="14" letter-spacing=".5" fill="#8aa8c8">20 scripts</text>
+<text x="30" y="311" font-size="14" letter-spacing=".5" fill="#8aa8c8">21 scripts</text>
 </svg>

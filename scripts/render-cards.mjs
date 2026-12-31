@@ -61,10 +61,28 @@ ${desc}
 </svg>`;
 }
 
+// Images on GitHub hold a single link, so demo and download links get their own buttons.
+function button(p) {
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="200" height="60" viewBox="0 0 200 60" font-family="Cinzel, 'Trajan Pro', Georgia, serif" text-anchor="middle">
+<defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#141b24"/><stop offset="1" stop-color="#080b0e"/></linearGradient></defs>
+<rect x="2" y="2" width="196" height="56" fill="url(#b)" stroke="#8a9aaa" stroke-width="1.5"/>
+<rect x="6" y="6" width="188" height="48" fill="none" stroke="#7896b4" stroke-opacity=".22"/>
+<path d="M2 2h12L2 14zM198 58h-12l12-12z" fill="#c8d8e8"/>
+<text x="100" y="24" font-size="11" font-style="italic" fill="#7f9ab5">${esc(p.title)}</text>
+<text x="100" y="44" font-size="15" font-weight="600" letter-spacing=".5" fill="#e4f0fc">${esc(p.demo.label)} ↗</text>
+</svg>`;
+}
+
 const images = [];
+const buttons = [];
 for (const p of projects) {
   writeFileSync(resolve(outDir, `${p.slug}.svg`), card(p));
   images.push(`<a href="${p.url}"><img src="./assets/cards/${p.slug}.svg" width="400" alt="${esc(p.alt)}"></a>`);
   console.log(`wrote assets/cards/${p.slug}.svg`);
+  if (p.demo) {
+    writeFileSync(resolve(outDir, `${p.slug}-demo.svg`), button(p));
+    buttons.push(`<a href="${p.demo.url}"><img src="./assets/cards/${p.slug}-demo.svg" width="195" alt="${esc(`${p.title}: ${p.demo.label}`)}"></a>`);
+    console.log(`wrote assets/cards/${p.slug}-demo.svg`);
+  }
 }
-console.log(`\n<!-- paste into README -->\n<p align="center">\n${images.join("\n")}\n</p>`);
+console.log(`\n<!-- paste into README -->\n<p align="center">\n${images.join("\n")}\n</p>\n<p align="center">\n${buttons.join("\n")}\n</p>`);

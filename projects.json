@@ -7,6 +7,7 @@
     "description": "Offline crew health monitoring for long\nspace missions. Readings are compared to\neach astronaut's own baseline, and every\nalert explains the rule that triggered it.",
     "footer": "NASA Space Apps 2026 Global Nominee",
     "url": "https://github.com/Azharelly/VitalisX",
+    "demo": { "label": "Live demo", "url": "https://vitalisx.vercel.app/" },
     "alt": "VitalisX: offline crew health monitoring for long space missions. NASA Space Apps 2026 Global Nominee."
   },
   {
@@ -17,6 +18,7 @@
     "description": "A full-stack platform for conversation\npractice and AI-generated flashcards,\nwith accounts and progress tracking\nthat persists between sessions.",
     "footer": "Full-stack web app",
     "url": "https://github.com/DerYokoya/AI-Language-Learning",
+    "demo": { "label": "Live demo", "url": "https://ai-language-learning.onrender.com/" },
     "alt": "AI Language Learning: full-stack conversation practice and AI-generated flashcards."
   },
   {
@@ -27,6 +29,7 @@
     "description": "A lightweight desktop note-taking app\nwith tabbed documents, TXT and HTML\nsupport, PDF export, and unit-tested\ncomponents.",
     "footer": "Desktop app",
     "url": "https://github.com/DerYokoya/NoteApp",
+    "demo": { "label": "Download v1.2.0", "url": "https://github.com/DerYokoya/NoteApp/releases/tag/v1.2.0" },
     "alt": "NoteApp: PyQt6 desktop note-taking app with PDF export."
   },
   {
@@ -34,9 +37,10 @@
     "title": "DevOps Toolkit",
     "icon": "terminal",
     "stack": "Bash, Python, GitHub Actions",
-    "description": "20 automation scripts for backups,\nmonitoring, deployment, and reporting.\nCron-friendly, dry-run first for destructive\nactions, and checked in CI on every push.",
-    "footer": "20 scripts",
+    "description": "21 automation scripts for backups,\nmonitoring, deployment, and reporting.\nCron-friendly, dry-run first for destructive\nactions, and checked in CI on every push.",
+    "footer": "21 scripts",
     "url": "https://github.com/DerYokoya/devops-toolkit",
-    "alt": "DevOps Toolkit: 20 Bash and Python automation scripts."
+    "demo": { "label": "Latest release", "url": "https://github.com/DerYokoya/devops-toolkit/releases/latest" },
+    "alt": "DevOps Toolkit: 21 Bash and Python automation scripts."
   }
 ]
