@@ -2,101 +2,63 @@ import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
-const __dirname = dirname(fileURLToPath(import.meta.url));
-const root = resolve(__dirname, "..");
+const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const outDir = resolve(root, "assets/cards");
 mkdirSync(outDir, { recursive: true });
-
 const projects = JSON.parse(readFileSync(resolve(root, "projects.json"), "utf8"));
 
-// Simple icon paths (stroke-based, 24x24 viewBox)
 const ICONS = {
-  pulse:    "M2 12h4l2-6 4 12 2-6h8",
-  chat:     "M4 5h16v10H8l-4 4V5z M8 9h8 M8 12h5",
-  quill:    "M4 20c4-10 8-14 16-16-2 8-6 12-16 16z M9 15l3 3",
-  terminal: "M4 6l6 6-6 6 M12 18h8",
+  pulse: '<path d="M2 18h7l3-9 6 17 4-11 2 3h6"/>',
+  chat: '<path d="M3 5h18v13H11l-5 5v-5H3z"/><path d="M24 12h5v12h-3v4l-5-4h-7v-3"/>',
+  quill: '<path d="M27 3C17 5 10 13 8 24c9-2 17-9 19-21zM4 29l17-19"/>',
+  terminal: '<path d="M16 2l12 7v14l-12 7-12-7V9z"/><path d="M10 12l5 4-5 4M17 21h6"/>',
 };
 
-function esc(s) {
-  return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-}
+// [x, y, radius] of the drifting lights
+const DOTS = [[352,42,1.6],[390,88,1],[318,70,1.2],[372,136,1.4],[60,306,1],[398,268,1.2]]
+  .map(([x, y, r], i) => `<circle class="d" style="animation-delay:-${(i * 0.9).toFixed(1)}s" cx="${x}" cy="${y}" r="${r}"/>`)
+  .join("");
 
-// Wrap description to ~38 chars per line, max 4 lines
-function wrap(text, width = 38, maxLines = 4) {
-  const words = text.split(/\s+/);
-  const lines = [];
-  let line = "";
-  for (const w of words) {
-    if ((line + " " + w).trim().length > width) {
-      lines.push(line.trim());
-      line = w;
-    } else {
-      line = (line + " " + w).trim();
+const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+
+// A "\n" in a description forces a line break; long lines still wrap on their own.
+function wrap(text, width = 44) {
+  return text.split("\n").flatMap((part) => {
+    const lines = [];
+    let line = "";
+    for (const word of part.split(/\s+/).filter(Boolean)) {
+      if (line && `${line} ${word}`.length > width) {
+        lines.push(line);
+        line = word;
+      } else line = line ? `${line} ${word}` : word;
     }
-  }
-  if (line) lines.push(line);
-  if (lines.length > maxLines) {
-    lines.length = maxLines;
-    lines[maxLines - 1] = lines[maxLines - 1].replace(/\s+\S*$/, "") + "…";
-  }
-  return lines;
+    return line ? [...lines, line] : lines;
+  });
 }
 
 function card(p) {
-  const descLines = wrap(p.description);
-  const descSvg = descLines
-    .map((l, i) => `<text x="32" y="${150 + i * 26}" class="desc">${esc(l)}</text>`)
-    .join("\n  ");
+  const lines = wrap(p.description);
+  if (lines.length > 4) console.warn(`${p.slug}: description is ${lines.length} lines, only 4 fit`);
+  const desc = lines.slice(0, 4)
+    .map((l, i) => `<text x="30" y="${180 + i * 25}" font-size="16" fill="#a9bdd1">${esc(l.replace(/'/g, "’"))}</text>`)
+    .join("");
+  const footerColor = p.slug === "vitalisx" ? "#e8d9a8" : "#8aa8c8";
 
-  const icon = ICONS[p.icon] ?? ICONS.terminal;
-
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300" role="img" aria-label="${esc(p.alt)}">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1220"/>
-      <stop offset="1" stop-color="#111827"/>
-    </linearGradient>
-    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#7dd3fc" stop-opacity="0.35"/>
-      <stop offset="1" stop-color="#7dd3fc" stop-opacity="0"/>
-    </radialGradient>
-    <clipPath id="clip"><rect width="400" height="300" rx="12"/></clipPath>
-  </defs>
-
-  <rect width="400" height="300" rx="12" fill="url(#bg)"/>
-  <g clip-path="url(#clip)">
-    <circle cx="52" cy="52" r="40" fill="url(#glow)"/>
-    <circle cx="360" cy="40" r="2" fill="#7dd3fc" opacity="0.7"/>
-    <circle cx="330" cy="90" r="1.5" fill="#7dd3fc" opacity="0.5"/>
-    <circle cx="370" cy="170" r="1.5" fill="#7dd3fc" opacity="0.6"/>
-    <circle cx="350" cy="240" r="2" fill="#7dd3fc" opacity="0.4"/>
-  </g>
-
-  <g transform="translate(32,32)">
-    <path d="${icon}" fill="none" stroke="#93c5fd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  </g>
-
-  <text x="32" y="96" class="title">${esc(p.title)}</text>
-  <g stroke="#475569" stroke-width="1.5" stroke-linecap="round">
-    <path d="M32 112 l6 -6 l6 6"/>
-    <path d="M44 112 l6 -6 l6 6"/>
-    <path d="M56 112 l6 -6 l6 6"/>
-  </g>
-  <text x="32" y="130" class="stack">${esc(p.stack)}</text>
-
-  ${descSvg}
-
-  <line x1="32" y1="248" x2="368" y2="248" stroke="#1f2937" stroke-width="1"/>
-  <text x="32" y="272" class="footer">${esc(p.footer)}</text>
-
-  <style>
-    .title  { fill:#f8fafc; font: 700 30px 'Helvetica Neue', Arial, sans-serif; }
-    .stack  { fill:#94a3b8; font: italic 13px 'Helvetica Neue', Arial, sans-serif; }
-    .desc   { fill:#cbd5e1; font: 15px 'Helvetica Neue', Arial, sans-serif; }
-    .footer { fill:#7dd3fc; font: 13px 'Helvetica Neue', Arial, sans-serif; }
-  </style>
-</svg>
-`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="420" height="340" viewBox="0 0 420 340" font-family="Cinzel, 'Trajan Pro', Georgia, serif">
+<style>.g{animation:p 3.5s ease-in-out infinite}.d{fill:#b4dcff;animation:p 5s ease-in-out infinite}@keyframes p{0%,100%{opacity:.2}50%{opacity:.9}}@media (prefers-reduced-motion:reduce){.g,.d{animation:none}}</style>
+<defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#141b24"/><stop offset="1" stop-color="#080b0e"/></linearGradient><radialGradient id="s"><stop stop-color="#64b4ff" stop-opacity=".45"/><stop offset="1" stop-color="#64b4ff" stop-opacity="0"/></radialGradient></defs>
+<rect x="4" y="4" width="412" height="332" fill="url(#b)" stroke="#8a9aaa" stroke-width="1.5"/>
+<rect x="9" y="9" width="402" height="322" fill="none" stroke="#7896b4" stroke-opacity=".22"/>
+<path d="M4 4h20L4 24zM416 336h-20l20-20z" fill="#c8d8e8"/>
+<circle class="g" cx="52" cy="52" r="42" fill="url(#s)"/>${DOTS}
+<g transform="translate(36 36)" fill="none" stroke="#d8ecff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${ICONS[p.icon] ?? ICONS.terminal}</g>
+<text x="30" y="108" font-size="27" font-weight="600" letter-spacing="1" fill="#e4f0fc">${esc(p.title)}</text>
+<path d="M30 130l7-9 5 9 5-9 5 9 5-9 7 9" fill="none" stroke="#6a8aaa" stroke-width="1.3"/>
+<text x="30" y="153" font-size="13" font-style="italic" fill="#7f9ab5">${esc(p.stack)}</text>
+${desc}
+<path d="M30 285h360" stroke="#7896b4" stroke-opacity=".3"/>
+<text x="30" y="311" font-size="14" letter-spacing=".5" fill="${footerColor}">${esc(p.footer)}</text>
+</svg>`;
 }
 
 const images = [];
@@ -105,5 +67,4 @@ for (const p of projects) {
   images.push(`<a href="${p.url}"><img src="./assets/cards/${p.slug}.svg" width="400" alt="${esc(p.alt)}"></a>`);
   console.log(`wrote assets/cards/${p.slug}.svg`);
 }
-
-console.log("\n<!-- paste into README -->\n<p align=\"center\">\n" + images.join("\n") + "\n</p>");
+console.log(`\n<!-- paste into README -->\n<p align="center">\n${images.join("\n")}\n</p>`);
