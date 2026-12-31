@@ -45,9 +45,7 @@ Second-year Software Engineering student focused on full-stack development and A
 <a href="https://github.com/DerYokoya/devops-toolkit"><img src="./assets/cards/devops.svg" width="400" alt="DevOps Toolkit: 20 Bash and Python automation scripts."></a>
 </p>
 
-> **My role on VitalisX:** rules engine (Watch/Alert detection, radiation dose calculation), PWA offline mode and deployment, plus several screens (radiation, "Why am I seeing this?", report, daily check-in). Built in 48 hours; one of [2,128 Global Nominees](https://www.spaceappschallenge.org/2026/awards/global-nominees/) out of 22,000+ teams. 7 flag rules, personal baselines across 10 health measures, 12-minute communication delay, Lighthouse 100 Accessibility / 100 Best Practices / 93 Performance.
-
-Built with [Azharelly](https://github.com/Azharelly), [OmarG0007](https://github.com/OmarG0007), [elkhattabimeryem8-blip](https://github.com/elkhattabimeryem8-blip), and [sofiamoita2008-hub](https://github.com/sofiamoita2008-hub).
+> **My role on VitalisX:** rules engine (Watch/Alert detection, radiation dose calculation), PWA offline mode and deployment, plus several screens (radiation, "Why am I seeing this?", report, daily check-in). Built in 48 hours; one of [2,128 Global Nominees](https://www.spaceappschallenge.org/2026/awards/global-nominees/) out of 22,000+ teams. 7 flag rules, personal baselines across 10 health measures, 12-minute communication delay, Lighthouse 100 Accessibility / 100 Best Practices / 93 Performance.<br><br>Built with [Azharelly](https://github.com/Azharelly), [OmarG0007](https://github.com/OmarG0007), [elkhattabimeryem8-blip](https://github.com/elkhattabimeryem8-blip), and [sofiamoita2008-hub](https://github.com/sofiamoita2008-hub).
 
 ## What I'm Currently Up To
 
