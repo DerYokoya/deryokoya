@@ -21,25 +21,6 @@
 ---
 </div>
 
-## Pile technologique
-
-<div align="center">
-
-| Catégorie | Technologies |
-|----------|-------------|
-| **Langages** | ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000) ![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=fff) ![C#](https://custom-icon-badges.demolab.com/badge/C%23-%23239120.svg?logo=cshrp&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=fff) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=fff) ![CSS](https://img.shields.io/badge/CSS-639?logo=css&logoColor=fff) |
-| **Frameworks et bibliothèques** | ![Unity](https://img.shields.io/badge/Unity-000?logo=unity&logoColor=fff) ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=fff) ![Express.js](https://img.shields.io/badge/Express.js-%23404d59.svg?logo=express&logoColor=%2361DAFB) ![PyQt6](https://img.shields.io/badge/PyQt6-41CD52?logo=qt&logoColor=fff) ![REST API](https://img.shields.io/badge/REST%20API-FF6C37?logo=postman&logoColor=fff) ![Nodemon](https://img.shields.io/badge/Nodemon-76D04B?logo=nodemon&logoColor=fff) ![OpenRouter](https://img.shields.io/badge/OpenRouter-94A3B8?logo=openrouter&logoColor=fff) |
-| **Bases de données** | ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=fff) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=fff) |
-| **Outils** | ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=fff) ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=fff) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=fff) ![Linux](https://img.shields.io/badge/Linux%20%2F%20WSL-FCC624?logo=linux&logoColor=000) ![Azure DevOps](https://custom-icon-badges.demolab.com/badge/Azure%20DevOps-0078D7.svg?logo=azuredevops&logoColor=white) ![Visual Studio Code](https://custom-icon-badges.demolab.com/badge/Visual%20Studio%20Code-0078d7.svg?logo=visualstudiocode&logoColor=white) ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-000?logo=intellijidea&logoColor=fff) ![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?logo=eclipseide&logoColor=fff) ![Visual Studio](https://custom-icon-badges.demolab.com/badge/Visual%20Studio-5C2D91.svg?&logo=visualstudio&logoColor=white) ![Sublime Text](https://img.shields.io/badge/Sublime%20Text-%23575757?logo=sublime-text&logoColor=important) |
-
-</div>
-
-<p align="center">
-<img src="./assets/languages.fr.svg" width="540" alt="Langages les plus utilisés dans mes dépôts publics">
-</p>
-
----
-
 ## Projets phares
 
 <p align="center">
@@ -56,6 +37,25 @@
 </p>
 
 > **Mon rôle sur VitalisX :** moteur de règles (détection Watch/Alert, calcul de la dose de radiation), mode hors ligne PWA et déploiement, ainsi que plusieurs écrans (radiation, « Pourquoi est-ce que je vois ça ? », rapport, bilan quotidien). Réalisé en 48 heures ; l'un des [2 128 Global Nominees](https://www.spaceappschallenge.org/2026/awards/global-nominees/) sur plus de 22 000 équipes. 7 règles de signalement, normales personnelles sur 10 mesures de santé, délai de communication de 12 minutes, Lighthouse 100 en Accessibilité / 100 en Bonnes pratiques / 93 en Performance.<br><br>En équipe avec [Azharelly](https://github.com/Azharelly), [OmarG0007](https://github.com/OmarG0007), [elkhattabimeryem8-blip](https://github.com/elkhattabimeryem8-blip) et [sofiamoita2008-hub](https://github.com/sofiamoita2008-hub).
+
+<p align="center">
+<img src="./assets/languages.fr.svg" width="540" alt="Langages les plus utilisés dans mes dépôts publics">
+</p>
+
+---
+
+## Pile technologique
+
+<div align="center">
+
+| Catégorie | Technologies |
+|----------|-------------|
+| **Langages** | ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000) ![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=fff) ![C#](https://custom-icon-badges.demolab.com/badge/C%23-%23239120.svg?logo=cshrp&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=fff) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=fff) ![CSS](https://img.shields.io/badge/CSS-639?logo=css&logoColor=fff) |
+| **Frameworks et bibliothèques** | ![Unity](https://img.shields.io/badge/Unity-000?logo=unity&logoColor=fff) ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=fff) ![Express.js](https://img.shields.io/badge/Express.js-%23404d59.svg?logo=express&logoColor=%2361DAFB) ![PyQt6](https://img.shields.io/badge/PyQt6-41CD52?logo=qt&logoColor=fff) ![REST API](https://img.shields.io/badge/REST%20API-FF6C37?logo=postman&logoColor=fff) ![Nodemon](https://img.shields.io/badge/Nodemon-76D04B?logo=nodemon&logoColor=fff) ![OpenRouter](https://img.shields.io/badge/OpenRouter-94A3B8?logo=openrouter&logoColor=fff) |
+| **Bases de données** | ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=fff) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=fff) |
+| **Outils** | ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=fff) ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=fff) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=fff) ![Linux](https://img.shields.io/badge/Linux%20%2F%20WSL-FCC624?logo=linux&logoColor=000) ![Azure DevOps](https://custom-icon-badges.demolab.com/badge/Azure%20DevOps-0078D7.svg?logo=azuredevops&logoColor=white) ![Visual Studio Code](https://custom-icon-badges.demolab.com/badge/Visual%20Studio%20Code-0078d7.svg?logo=visualstudiocode&logoColor=white) ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-000?logo=intellijidea&logoColor=fff) ![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?logo=eclipseide&logoColor=fff) ![Visual Studio](https://custom-icon-badges.demolab.com/badge/Visual%20Studio-5C2D91.svg?&logo=visualstudio&logoColor=white) ![Sublime Text](https://img.shields.io/badge/Sublime%20Text-%23575757?logo=sublime-text&logoColor=important) |
+
+</div>
 
 ## Ce que je fais en ce moment
 
