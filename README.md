@@ -8,40 +8,18 @@
   <!-- Animated header banner -->
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Hey,%20I'm%20Dory%20👋🏾&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineering%20Student%20%40%20Concordia%20University&descAlignY=58&descSize=18&animation=fadeIn" style="border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.2); margin-bottom: 20px;"/>
 
-  <!-- Typing animation -->
-  <a href="https://github.com/DerYokoya" style="display: inline-block; margin-bottom: 20px; text-decoration: none;">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Second-Year+Software+Engineering+Student;Full-Stack+Developer+in+the+Making;Game+Dev+Enthusiast;Building+cool+things%2C+one+commit+at+a+time" alt="Typing SVG" style="border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.15);"/>
-  </a>
-</div>
-
-<br>
-
-<!-- Status badges -->
-<p>
-  <img src="https://img.shields.io/badge/Year-2nd%20Year%20SWE-blueviolet?style=for-the-badge&logo=graduation-cap&logoColor=white" />
-  <img src="https://img.shields.io/badge/Based%20in-Montréal%2C%20QC-red?style=for-the-badge&logo=location&logoColor=white" />
-</p>
-
+  <p>
+    <strong>Machine Learning & AI · Full-Stack · Frontend · Backend</strong><br>
+    <em>Turning ideas into working software, from interface to API</em>
+  </p>
 </div>
 
 ---
 
-## About Me
-
-```ts
-const dory = {
-  name:        "Dory",
-  handle:      "DerYokoya",
-  school:      "Concordia University — Software Engineering",
-  year:        "2nd Year",
-  location:    "Montréal, QC",
-  interests:   ["AI/ML", "Full-Stack Dev", "Game Dev", "Building useful tools"]
-};
-```
-
-I'm a second-year Software Engineering student who loves building things that are actually *useful*, whether that's a desktop app to stay organized, a bot to liven up a group chat, or an AI assistant to make learning feel less painful. I pick up new tools fast and I'm always looking for the next interesting problem to solve.
+Second-year Software Engineering student focused on full-stack development and AI/ML. I love building end-to-end applications and solving real problems with code. Fast learner eager to tackle new challenges.
 
 ---
+</div>
 
 ## Tech Stack
 
@@ -114,8 +92,6 @@ A collection of **20 Bash and Python automation scripts** for **backups**, **sys
 </tr>
 </table>
 
-> **Also:** [H25-SIM-CIRCUIT](https://github.com/DerYokoya/H25-SIM-CIRCUIT) — a team-built **Unity/C#** circuit simulator with custom shaders, developed with a shared **Git** workflow.
-
 ---
 
 ## What I'm Currently Up To
@@ -135,7 +111,7 @@ A collection of **20 Bash and Python automation scripts** for **backups**, **sys
   <img src="https://img.shields.io/badge/GitHub-DerYokoya-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 &nbsp;
-<a href="https://www.linkedin.com/in/dory-saint-surin-629639300">
+<a href="https://www.linkedin.com/in/dory-saint-surin">
   <img src="https://img.shields.io/badge/LinkedIn-Dory%20Saint--Surin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 &nbsp;
